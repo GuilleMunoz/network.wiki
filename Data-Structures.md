@@ -1,6 +1,4 @@
-Welcome to the Documentation of this project.
-
-# Data Structures
+Here we define the classes the project will define
 
 ### Graph
 
