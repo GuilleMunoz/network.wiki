@@ -1,4 +1,4 @@
-Here we define the classes the project will define
+Here we define the structures the project will define.
 
 ### Graph
 
