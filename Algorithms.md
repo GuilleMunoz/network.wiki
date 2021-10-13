@@ -1,5 +1,3 @@
-# Algorithms
-
 All the algorithms will be implemented in their own class, which will have a run function.
 
 ## Strongly Connected Components
